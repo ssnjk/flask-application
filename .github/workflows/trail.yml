@@ -1,0 +1,11 @@
+name: first_action
+on: workflow_dispatch
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello_world
+        run: echo "hii"
+      - name: bye_world
+        run: echo "bye"
+    
